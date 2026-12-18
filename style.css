@@ -1,0 +1,220 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #121212;
+    color: #f5f5f5;
+    line-height: 1.65;
+}
+
+.navbar {
+    background-color: #121212;
+    border-bottom: 1px solid #34313b;
+}
+
+.navbar-brand {
+    font-size: 1.45rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.accent {
+    color: #a78bfa;
+}
+
+.navbar .nav-link {
+    color: #f5f5f5;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #a78bfa;
+}
+
+section, footer, header {
+    scroll-margin-top: 85px;
+}
+
+/* Carusel */
+.carousel-item img {
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+}
+
+.carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(18,18,18,.90), rgba(18,18,18,.30));
+}
+
+.hero-text {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 12%;
+    width: 72%;
+    max-width: 720px;
+    transform: translateY(-50%);
+}
+
+.hero-text h1 {
+    font-size: clamp(2.4rem, 5vw, 4.5rem);
+    font-weight: bold;
+    line-height: 1.08;
+}
+
+.hero-text p {
+    max-width: 490px;
+    font-size: 1.1rem;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 9%;
+}
+
+.carousel-indicators .active {
+    background-color: #f97316;
+}
+
+.btn-event {
+    background-color: #f97316;
+    color: #121212;
+    font-weight: bold;
+    border: 0;
+    padding: 12px 22px;
+}
+
+.btn-event:hover, .btn-event:focus {
+    background-color: #ff9a54;
+    color: #121212;
+}
+
+/* Secțiuni */
+section {
+    padding: 72px 0;
+}
+
+h2 {
+    font-weight: bold;
+    font-size: clamp(1.9rem, 3vw, 2.7rem);
+    margin-bottom: 20px;
+}
+
+main p {
+    color: #d7d4db;
+}
+
+.sectiune-alternativa {
+    background-color: #1c1922;
+}
+
+.foto-despre {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Carduri */
+.card {
+    background-color: #24212b;
+    color: #f5f5f5;
+    border: 1px solid #433b50;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+.badge-mov {
+    background-color: #8b5cf6;
+    color: #121212;
+}
+
+.badge-portocaliu {
+    background-color: #f97316;
+    color: #121212;
+}
+
+.pret {
+    color: #ff9850;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.tip-imagine {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.galerie-img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.focus-portret {
+    object-position: center 35%;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    color: #c9c4d2;
+    font-size: .9rem;
+    margin-top: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #221935;
+    border-top: 3px solid #8b5cf6;
+    padding: 42px 0 24px;
+}
+
+footer a {
+    color: #f5f5f5;
+    overflow-wrap: anywhere;
+}
+
+footer a:hover {
+    color: #f97316;
+}
+
+.social a {
+    display: inline-block;
+    margin-right: 18px;
+    font-size: 1.8rem;
+}
+
+@media (max-width: 767px) {
+    section {
+        padding: 48px 0;
+    }
+
+    .carousel-item img {
+        height: 430px;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .foto-despre {
+        height: 260px;
+    }
+}
